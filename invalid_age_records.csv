@@ -1,0 +1,14 @@
+patient_id,name,date_of_birth,gender,medical_condition,treatments,doctors_notes,admit_date,discharge_date,bill_amount,age_at_admission,length_of_stay
+8e36ba50-ebde-4b68-81b9-3cdca0b7eade,Michael Williams,2021-12-06,Male,Stroke,Physical Therapy,Referred to physical therapy for mobility improvement.,2021-07-15,2021-08-05,21413.36,-1,21
+d03ee15d-4b2a-4d92-9f99-75df12227db8,David Smith,2023-08-20,Male,Sinusitis,Antibiotics,Prescribed decongestants to relieve sinus pressure.,2021-08-21,2021-09-17,1370.5,-2,27
+e8561512-6dcb-4ce1-9ee5-756174f40065,Henry Smith,2024-02-10,Female,Alzheimer's Disease,Cognitive Behavioral Therapy,Started on medication to slow progression of symptoms.,2021-09-08,2021-09-28,6290.08,-3,20
+272ebfdc-ee1c-4d5a-859f-9d505128eceb,Jonathan Schroeder,2023-06-19,Female,Stroke,Speech Therapy,Monitored for signs of stroke recurrence.,2021-09-14,2021-10-03,28489.14,-2,19
+8fbd396c-963b-4098-b5fb-2e07b892fa3d,Erik Stewart,2024-07-01,Female,Cancer,Radiation Therapy,Discussed surgical options and potential outcomes.,2021-09-28,2021-10-13,27284.75,-3,15
+dc12b127-960a-46b0-80c9-ac2836e8c0a4,Brian Sanders,2023-08-25,Male,Pneumonia,Oxygen Therapy,Monitor for any signs of respiratory distress.,2021-11-10,2021-11-30,19103.6,-2,20
+acf26c03-bdbe-4a2f-a73b-05ce0907bd4b,Michelle Riley,2022-01-28,Female,Bronchitis,Rest,Monitor for any signs of worsening respiratory symptoms.,2021-12-01,2021-12-11,2919.32,-1,10
+1872c7d1-407f-4428-ac81-1e54739a1608,Mary Fritz,2022-02-26,Female,Depression,Therapy,Prescribed antidepressant medication.,2021-12-20,2022-01-12,2473.17,-1,23
+a78a00e7-e5e2-4124-aaae-3e0fa453f335,Brenda Marquez,2023-07-10,Male,Arthritis,Physical Therapy,Prescribed anti-inflammatory medication.,2022-03-05,2022-03-20,9840.5,-2,15
+21198a84-530d-4342-b7b7-ee2299303002,Nancy Fox,2024-01-30,Female,Sinusitis,Decongestants,Started on antibiotics for bacterial infection.,2022-05-24,2022-06-08,2623.46,-2,15
+93167005-c26e-4b8f-bec9-2026504cc873,Anthony Dean,2024-06-04,Male,Common Cold,Rest,Advised rest and increased fluid intake.,2022-08-11,2022-09-02,172.09,-2,22
+92200470-b2de-4fca-90cc-6ae09c31e81f,Kelsey Miller,2024-06-02,Female,Urinary Tract Infection,Hydration,Advised increased fluid intake.,2022-10-12,2022-10-21,2821.79,-2,9
+e29b5087-af30-43c6-8678-9100875df611,Robert Rodriguez,2024-01-20,Male,Asthma,Medication,Advised to avoid known asthma triggers.,2023-01-03,2023-01-30,1173.73,-2,27
